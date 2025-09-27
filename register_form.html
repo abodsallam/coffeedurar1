@@ -1,0 +1,30 @@
+<form id="registerFormAjax" class="p-3">
+    <p class="text-secondary text-end">
+        أكمل البيانات التالية لإنشاء حساب جديد في شبكة دُرر.
+    </p>
+    
+    <div class="mb-3 text-end">
+        <label for="regEmail" class="form-label">البريد الإلكتروني:</label>
+        <input type="email" class="form-control" id="regEmail" required 
+               placeholder="ادخل بريدك الإلكتروني" aria-describedby="emailFormatHelp">
+        <div id="emailFormatHelp" class="form-text">
+            يجب أن يكون البريد صالحاً.
+        </div>
+    </div>
+    
+    <div class="mb-3 text-end">
+        <label for="regPass" class="form-label">كلمة المرور:</label>
+        <input type="password" class="form-control" id="regPass" minlength="6" required 
+               placeholder="6 أحرف أو أكثر">
+    </div>
+    
+    <div class="mb-3 text-end">
+        <label for="regPassConfirm" class="form-label">تأكيد كلمة المرور:</label>
+        <input type="password" class="form-control" id="regPassConfirm" required 
+               placeholder="أعد إدخال كلمة المرور">
+    </div>
+
+    <button type="submit" class="btn w-100 mt-3" style="background-color: #4b3832; color: white;">
+        <i class="fas fa-user-plus me-2"></i> تسجيل حساب جديد
+    </button>
+</form>
